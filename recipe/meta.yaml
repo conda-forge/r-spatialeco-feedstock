@@ -1,4 +1,4 @@
-{% set version = "2.0-4" %}
+{% set version = "2.0-5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/spatialEco_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/spatialEco/spatialEco_{{ version }}.tar.gz
-  sha256: f2a8bc151f9d4777495e795b09ac3d11babbc394c841606c9240dbfa40aa38ce
+  sha256: ae12d6293dc13f160e396fd0b61d63fe4ec252d74ce3400da13fd40b5ba16eb8
 
 build:
   number: 0
